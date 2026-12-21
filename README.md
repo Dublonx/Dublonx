@@ -1,14 +1,5 @@
 <div align="center">
 
-<!--
-![Gif](Images/jm.gif)
-
-### Jm Dūblon
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&color=2196F3&width=435&lines=Frontend+Developer;Graphic+Designer;Video+Editor">
-
--->
-
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
